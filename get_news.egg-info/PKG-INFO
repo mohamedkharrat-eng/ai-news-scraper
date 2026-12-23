@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: get-news
+Version: 0.1.0
+Requires-Dist: requests
+Requires-Dist: feedparser
+Requires-Dist: openai

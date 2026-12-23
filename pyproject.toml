@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "get-news"
+version = "0.1.0"
+dependencies = ["requests", "feedparser", "openai"]
+
+[project.scripts]
+get-news = "main:main"
+
+[tool.setuptools]
+py-modules = ["main", "github", "hf", "hn", "blogs", "filters", "llm", "tools", "agent", "memory"]
